@@ -156,7 +156,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_hip_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_hip_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.08434</mass>
@@ -179,7 +179,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_hip_motor_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_hip_motor_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.13848</mass>
@@ -225,7 +225,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_shin_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_shin_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.11169</mass>
@@ -248,7 +248,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_foot_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_foot_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.04678</mass>
@@ -271,7 +271,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/abs_motors_respondable.STL"></mesh>
+				<mesh filename="package://meshes/abs_motors_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.27838</mass>
@@ -340,7 +340,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/bust_motors_respondable.STL"></mesh>
+				<mesh filename="package://meshes/bust_motors_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.15889</mass>
@@ -409,7 +409,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/head_respondable.STL"></mesh>
+				<mesh filename="package://meshes/head_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.2126</mass>
@@ -432,7 +432,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_shoulder_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_shoulder_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.00838</mass>
@@ -455,7 +455,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_shoulder_motor_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_shoulder_motor_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.08288</mass>
@@ -501,7 +501,7 @@
 		<collision>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
 			<geometry>
-				<mesh filename="package://meshes/l_forearm_respondable.STL"></mesh>
+				<mesh filename="package://meshes/l_forearm_respondable.stl"></mesh>
 			</geometry>
 		</collision>
 		<mass>0.04863</mass>
